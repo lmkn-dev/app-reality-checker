@@ -1,0 +1,14 @@
+interface:
+  display_name: App Reality Checker
+  short_description: Stress-test apps against real-world user behavior
+  default_prompt: Use $app-reality-checker to audit my app for real-world failures
+    and release readiness.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
